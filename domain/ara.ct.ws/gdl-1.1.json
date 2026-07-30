@@ -1,0 +1,7 @@
+{
+  "name": "gerarealmec3-crypto",
+  "subdomain": "gdl-1.1.ara.ct.ws",
+  "records": {
+    "CNAME": ["gerarealmec3-crypto.github.io"]
+  }
+}
